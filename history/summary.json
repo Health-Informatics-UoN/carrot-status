@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 249,
-    "timeDay": 145,
-    "timeWeek": 204,
-    "timeMonth": 236,
+    "timeDay": 151,
+    "timeWeek": 197,
+    "timeMonth": 234,
     "timeYear": 253,
     "dailyMinutesDown": {}
   },
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1546,
-    "timeDay": 1327,
-    "timeWeek": 1647,
-    "timeMonth": 1799,
-    "timeYear": 1713,
+    "time": 1547,
+    "timeDay": 1436,
+    "timeWeek": 1632,
+    "timeMonth": 1790,
+    "timeYear": 1712,
     "dailyMinutesDown": {}
   },
   {
@@ -47,9 +47,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 607,
-    "timeDay": 364,
-    "timeWeek": 508,
-    "timeMonth": 524,
+    "timeDay": 388,
+    "timeWeek": 494,
+    "timeMonth": 520,
     "timeYear": 606,
     "dailyMinutesDown": {}
   },
@@ -65,10 +65,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.45%",
     "time": 749,
-    "timeDay": 429,
+    "timeDay": 489,
     "timeWeek": 547,
-    "timeMonth": 635,
-    "timeYear": 766,
+    "timeMonth": 632,
+    "timeYear": 765,
     "dailyMinutesDown": {
       "2026-11-11": 580,
       "2026-11-10": 1440,
@@ -77,28 +77,6 @@
       "2026-11-07": 1440,
       "2026-11-06": 1440,
       "2026-11-05": 359
-    }
-  },
-  {
-    "name": "Lettuce API",
-    "url": "https://api.lettuce.carrot.ac.uk/health",
-    "icon": "https://icons.duckduckgo.com/ip3/api.lettuce.carrot.ac.uk.ico",
-    "slug": "lettuce-api",
-    "status": "down",
-    "uptime": "99.59%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.59%",
-    "time": 577,
-    "timeDay": 313,
-    "timeWeek": 425,
-    "timeMonth": 471,
-    "timeYear": 577,
-    "dailyMinutesDown": {
-      "2026-09-25": 290,
-      "2026-10-05": 411,
-      "2026-12-15": 0
     }
   }
 ]
