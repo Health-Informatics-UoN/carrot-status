@@ -1,7 +1,7 @@
 url: https://airflow.carrot.ac.uk/api/v2/monitor/health
 status: up
 code: 200
-responseTime: 632
-lastUpdated: 2026-12-16T23:03:47.563Z
+responseTime: 591
+lastUpdated: 2026-12-17T23:04:00.468Z
 startTime: 2025-06-26T13:39:22.495Z
 generator: Upptime <https://github.com/upptime/upptime>
